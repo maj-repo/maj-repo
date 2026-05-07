@@ -1,4 +1,4 @@
-# Hi, I'm Lana 👋
+# Hi, I'm Jianjun 👋
 
 **Senior Data Scientist · ML Engineering · Quantitative Risk**  
 Dubai, UAE · Open to remote opportunities
@@ -7,7 +7,7 @@ Dubai, UAE · Open to remote opportunities
 
 ## About me
 
-I build production machine learning systems at the intersection of **AI engineering** and **quantitative finance**. Currently at Emirates NBD (one of the UAE's largest banks), where I own end-to-end ML lifecycle — from problem definition through deployment and monitoring.
+I build production machine learning systems at the intersection of **AI engineering** and **quantitative finance**. Currently at a UAE commercial bank, where I own end-to-end ML lifecycle — from problem definition through deployment and monitoring.
 
 My background spans both sides of the model table: I've spent years building credit risk and impairment models, and an equal amount of time validating and stress-testing them against CBUAE regulatory standards. That dual perspective shapes how I think about model risk, explainability, and production reliability.
 
@@ -94,8 +94,6 @@ Octagon Advisors, Singapore                  2017 – 2019
 ## Let's connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lana--jianjun--ma-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/lana-jianjun-ma)
-[![Email](https://img.shields.io/badge/Email-poputalk@gmail.com-D14836?style=flat&logo=gmail)](mailto:poputalk@gmail.com)
-
 ---
 
 *Based in Dubai · Open to senior remote roles at EU fintechs and financial institutions*
